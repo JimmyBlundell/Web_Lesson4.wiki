@@ -24,4 +24,4 @@ Here, you see my username, my profile picture, my user ID, as well as a working 
 And, as usual, the link to my javascript code, where most of the work was done:
 [javascript/jquery code](https://github.com/JimmyBlundell/Web_Lesson4/blob/master/ICP/GitHubUserFinder/script.js)
 
-This lesson did a great deal to show me how JQuery can easily be used to manipulate the DOM in an efficient manager, as well as hot to use some APIs!
+This lesson did a great deal to show me how JQuery can easily be used to manipulate the DOM in an efficient manager, as well as how to use some APIs!
